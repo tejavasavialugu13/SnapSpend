@@ -47,4 +47,72 @@ SnapSpend/
 ### 1. Clone the Repository
 
 ```bash
-git
+git clone https://github.com/tejavasavialugu13/SnapSpend.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd SnapSpend
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python3 -m venv .venv
+```
+
+### 4. Activate the Virtual Environment
+
+```bash
+source .venv/bin/activate
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install streamlit pandas plotly pillow
+```
+
+### 6. Run the Application
+
+```bash
+streamlit run app.py
+```
+
+Open the local URL displayed in your terminal to access SnapSpend.
+
+## OCR Requirements
+
+SnapSpend integrates Apple's Vision framework through a Swift helper for receipt text recognition.
+
+The OCR functionality requires:
+- macOS
+- Swift
+- Apple's Vision framework
+
+## Application Goals
+
+SnapSpend aims to make personal expense management easier by reducing manual data entry, organizing financial records, and presenting spending information in an understandable format.
+
+## Future Improvements
+
+- Advanced financial analytics
+- Monthly and yearly spending reports
+- Improved receipt recognition
+- Additional export formats
+- Enhanced financial insights
+
+## Author
+
+**Teja Vasavi Alugu**
+
+GitHub: [@tejavasavialugu13](https://github.com/tejavasavialugu13)
+
+## Repository
+
+[View SnapSpend on GitHub](https://github.com/tejavasavialugu13/SnapSpend)
+
+---
+
+*SnapSpend – Scan Smart. Track Better. Spend Wisely.*
